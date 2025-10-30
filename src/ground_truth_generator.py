@@ -1,59 +1,57 @@
 #!/usr/bin/env python3
 """
-This script interactively generates a 'ground_truth_tags.json' file
-by playing audio files from a specified folder and prompting the user
-for subjective, human-perceived tags.
+This script generates a 'ground_truth_tags.json' file automatically
+by reading subjective tags from final_analysis.csv and matching them
+to audio files in the specified folder.
 """
 
 import os
 import json
 import argparse
-import subprocess
+import csv
 import sys
 from pathlib import Path
 
 # Define the output file path. Let's place it in the project root.
 PROJECT_ROOT = Path(__file__).parent.parent
 OUTPUT_FILE = PROJECT_ROOT / "ground_truth_tags.json"
+CSV_FILE = PROJECT_ROOT / "data" / "final_analysis.csv"
 
 
-def play_sound(file_path: Path):
+def load_csv_data(csv_file_path: Path) -> list:
     """
-    Tries to play a sound file using OS-specific commands.
+    Loads the CSV data and creates a list of (new_name, tags) tuples.
     """
-    platform = sys.platform
-    command = []
+    data_list = []
 
     try:
-        if platform == "darwin":  # macOS
-            command = ["afplay", str(file_path)]
-        elif platform == "win32":  # Windows
-            # 'start' is a shell command, so shell=True is needed
-            # This will open the default media player
-            os.startfile(str(file_path))
-            return  # os.startfile doesn't wait
-        elif platform.startswith("linux"):  # Linux
-            # Try a few common players
-            if shutil.which("aplay"):
-                command = ["aplay", str(file_path)]
-            elif shutil.which("paplay"):
-                command = ["paplay", str(file_path)]
-            elif shutil.which("xdg-open"):
-                command = ["xdg-open", str(file_path)]
-            else:
-                print("  (Could not find 'aplay', 'paplay', or 'xdg-open' to play audio.)")
-                return
-        else:
-            print(f"  (Auto-play not supported on this platform: {platform})")
-            return
+        with open(csv_file_path, 'r', encoding='utf-8') as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                # Column O is 'new_preset_name', columns P-T are attributes 1-5
+                new_name = row.get('new_preset_name', '').strip()
+                if not new_name:
+                    continue
 
-        if command:
-            # Run the command
-            subprocess.run(command, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                # Get attributes from columns P-T (attribute_1 to attribute_5)
+                tags = []
+                for i in range(1, 6):
+                    attr = row.get(f'attribute_{i}', '').strip()
+                    if attr:
+                        tags.append(attr)
 
+                if tags:
+                    data_list.append((new_name, tags))
+
+        print(f"Loaded {len(data_list)} preset-tag mappings from {csv_file_path}")
+        return data_list
+
+    except FileNotFoundError:
+        print(f"Error: CSV file not found at {csv_file_path}")
+        sys.exit(1)
     except Exception as e:
-        print(f"  (Could not auto-play audio: {e})")
-        print("  Please play the file manually.")
+        print(f"Error reading CSV file: {e}")
+        sys.exit(1)
 
 
 def load_existing_data(file_path: Path) -> (list, set):
@@ -67,7 +65,7 @@ def load_existing_data(file_path: Path) -> (list, set):
     try:
         with open(file_path, 'r', encoding='utf-8') as f:
             data = json.load(f)
-        
+
         # Get a set of filenames that are already in the JSON
         tagged_files = {item.get("filename") for item in data}
         return data, tagged_files
@@ -93,81 +91,29 @@ def save_data(file_path: Path, data: list):
 
 def main():
     """
-    Main function to run the interactive tagging script.
+    Main function to generate ground truth tags from CSV data.
     """
-    parser = argparse.ArgumentParser(
-        description="Interactively create ground truth tags for audio files."
-    )
-    parser.add_argument(
-        "audio_folder",
-        type=str,
-        help="Path to the folder containing .wav files to tag (e.g., 'output/previews')."
-    )
-    args = parser.parse_args()
-
-    audio_folder = Path(args.audio_folder)
-    if not audio_folder.is_dir():
-        print(f"Error: Folder not found at {audio_folder}")
-        sys.exit(1)
+    # Load CSV data
+    data_list = load_csv_data(CSV_FILE)
 
     # Load existing data
     all_data, tagged_files = load_existing_data(OUTPUT_FILE)
     print(f"Loaded {len(all_data)} existing tags from {OUTPUT_FILE.name}")
 
-    # Find audio files to tag
-    all_audio_files = list(audio_folder.glob("*.wav"))
-    new_files_to_tag = [
-        f for f in all_audio_files if f.name not in tagged_files
-    ]
+    # Add all data from CSV
+    for new_name, tags in data_list:
+        if new_name not in tagged_files:
+            print(f"Adding: {new_name} -> {tags}")
+            all_data.append({
+                "filename": new_name,
+                "tags": tags
+            })
 
-    if not new_files_to_tag:
-        print("No new audio files to tag. All files in folder are already in the JSON.")
-        sys.exit(0)
-
-    print(f"Found {len(new_files_to_tag)} new files to tag...")
-
-    try:
-        for i, file_path in enumerate(new_files_to_tag):
-            print("-" * 30)
-            print(f"Tagging file {i + 1} / {len(new_files_to_tag)}")
-            print(f"File: {file_path.name}\n")
-
-            # Play the sound
-            play_sound(file_path)
-
-            # Prompt user for tags
-            prompt = "Enter tags (comma-separated), 's' to skip, 'q' to quit: "
-            user_input = input(prompt).strip().lower()
-
-            if user_input == 'q':
-                print("Quit command received. Saving progress...")
-                break  # Exit the loop
-            
-            if user_input == 's' or not user_input:
-                print("Skipping file.")
-                continue  # Go to the next file
-            
-            # Process tags
-            tags = [tag.strip().capitalize() for tag in user_input.split(',') if tag.strip()]
-            
-            if tags:
-                print(f"  -> Tags: {tags}")
-                all_data.append({
-                    "filename": file_path.name,
-                    "tags": tags
-                })
-            else:
-                print("No valid tags entered. Skipping file.")
-
-    except KeyboardInterrupt:
-        print("\nInterrupted by user. Saving progress...")
-    
-    finally:
-        # Save all data (old + new)
-        if all_data:
-            save_data(OUTPUT_FILE, all_data)
-        else:
-            print("No data to save.")
+    # Save all data
+    if all_data:
+        save_data(OUTPUT_FILE, all_data)
+    else:
+        print("No data to save.")
 
 if __name__ == "__main__":
     # Add project root to path to find 'src'

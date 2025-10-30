@@ -1,0 +1,165 @@
+filename,diag_tonalness,diag_attack,diag_brightness,diag_bass_presence,diag_rhythm_density,diag_dynamic_range,diag_loudness,diag_timbre,suggested_instrument_type,suggestedcategory,suggestedsubcategory1,suggestedsubcategory2,alignment_score,new_preset_name,attribute_1,attribute_2,attribute_3,attribute_4,attribute_5
+BASS_Sub_BASS_01.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Noise Pad,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+BASS_Sub_BASS_02.fxp.wav,Noisy,Swell,Airy,Balanced,Groove,Punchy,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,2,Airy Noise Swell,Pad/Atmosphere,Balanced,Airy,Swell,Noisy
+BASS_Sub_BASS_03.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,Roll,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Sub Pad,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+BASS_Sub_BASS_04.fxp.wav,Noisy,Swell,Bright,Thin,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,1,Bright Thin Swell,Synth/Lead,Thin,Bright,Swell,Noisy
+BASS_Sub_BASS_05.fxp.wav,Weakly Tonal,Swell,Bright,Sub-Heavy,Roll,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Tonal Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Weakly Tonal
+BASS_Sub_BASS_06.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Roll,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Complex Sub Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_07.fxp.wav,Noisy,Swell,Airy,Full,Groove,Spiky,Quiet,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,3,Airy Groove Pad,Pad/Atmosphere,Full,Airy,Swell,Noisy
+BASS_Sub_BASS_08.fxp.wav,Noisy,Pad,Dark,Sub-Heavy,One-Shot,Spiky,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Dark Sub Pad,Bass,Sub-Heavy,Dark,Pad,Noisy
+BASS_Sub_BASS_09.fxp.wav,Noisy,Swell,Airy,Full,Roll,Spiky,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,3,Airy Roll Pad,Pad/Atmosphere,Full,Airy,Swell,Noisy
+BASS_Sub_BASS_10.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Groove,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Sub Groove,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_808_Durt_2.fxp.wav,Noisy,Pluck,Mellow,Sub-Heavy,Roll,Spiky,Medium,Complex,Bass,Tonal,Bass,Dark & Tonal,5,Dirty 808 Pluck,Bass,Sub-Heavy,Mellow,Pluck,Noisy
+BASS_Sub_BASS_Agressive_Alien.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Groove,Spiky,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Aggressive Alien Swell,Synth/Lead,Sub-Heavy,Present,Swell,Noisy
+BASS_Sub_BASS_Cheetah_2.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Cheetah Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Chemist.fxp.wav,Noisy,Soft,Present,Sub-Heavy,Groove,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Soft Chemist Lead,Synth/Lead,Sub-Heavy,Present,Soft,Noisy
+BASS_Sub_BASS_Classic_Dub.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Roll,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Classic Dub Pad,Synth/Lead,Sub-Heavy,Present,Pad,Complex
+BASS_Sub_BASS_Clean_Wobble_2.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Roll,Compressed,Loud,Complex,Bass,Tonal,Bass,Dark & Tonal,4,Mellow Wobble Bass,Bass,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Comb_Screecher.fxp.wav,Noisy,Soft,Bright,Sub-Heavy,Roll,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Comb Lead,Synth/Lead,Sub-Heavy,Bright,Soft,Noisy
+BASS_Sub_BASS_Cyber_Demon.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Cyber Demon Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Dark_Womp.fxp.wav,Atonal,Swell,Dark,Sub-Heavy,Dense,Dynamic,Loud,Rich,Bass,Tonal,Bass,Dark & Tonal,5,Dark Atonal Womp,Bass,Sub-Heavy,Dark,Swell,Atonal
+BASS_Sub_BASS_Dexterous_Wobble.fxp.wav,Noisy,Soft,Dark,Sub-Heavy,Dense,Spiky,Medium,Simple,Bass,Tonal,Bass,Dark & Tonal,4,Soft Dark Wobble,Bass,Sub-Heavy,Dark,Soft,Noisy
+BASS_Sub_BASS_Dirt.fxp.wav,Atonal,Soft,Bright,Sub-Heavy,Groove,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Dirt Lead,Synth/Lead,Sub-Heavy,Bright,Soft,Atonal
+BASS_Sub_BASS_DistBass.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Dense,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Distorted Bass Pad,Synth/Lead,Sub-Heavy,Present,Pad,Complex
+BASS_Sub_BASS_DonkyBoi.fxp.wav,Noisy,Transient,Dark,Sub-Heavy,One-Shot,Spiky,Quiet,Rich,Bass,Tonal,Bass,Dark & Tonal,4,Dark Sub Stab,Bass,Sub-Heavy,Dark,Transient,Rich
+BASS_Sub_BASS_Evil_Tipper_Sound_Add_OTT_.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Evil Tipper Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_EVOLbass.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Evolving Bright Bass,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Evolving_Reese_Bass.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,5,Evolving Bright Reese,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Firestep.fxp.wav,Noisy,Pad,Mellow,Sub-Heavy,Roll,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Mellow Fire Pad,Synth/Lead,Sub-Heavy,Mellow,Pad,Complex
+BASS_Sub_BASS_Formant_Square_Stab.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,One-Shot,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,5,Bright Formant Stab,Synth/Lead,Sub-Heavy,Bright,Swell,Complex
+BASS_Sub_BASS_Fuzzwub.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Fuzzy Wub Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_Ghost.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Mellow Ghost Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Gnarrr.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Roll,Compressed,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Gnar Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Gnarrr2.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Roll,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Present Gnar Pad,Synth/Lead,Sub-Heavy,Present,Pad,Complex
+BASS_Sub_BASS_Growly_Reese_pitch_bend_.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,5,Growly Bright Reese,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Growly_Wobbler.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,5,Growly Wobble Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Gutwomp.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Dense,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Present Gut Womp,Synth/Lead,Sub-Heavy,Present,Pad,Complex
+BASS_Sub_BASS_Heavyweight.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Groove,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Heavyweight Groove,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_heinhein.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Groove,Punchy,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Mellow Sub Groove,Synth/Lead,Sub-Heavy,Mellow,Swell,Rich
+BASS_Sub_BASS_Irritate.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Groove,Punchy,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Irritating Mellow Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Rich
+BASS_Sub_BASS_Jiggly_Wobbler.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Roll,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Jiggly Wobble Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_Juicy_Wobbler.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,One-Shot,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,5,Juicy Wobble Stab,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Long_Evolving_Tipper_Bass.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Long Evolving Tipper,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_Machine_Wobbler.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Machine Wobble Swell,Synth/Lead,Sub-Heavy,Present,Swell,Noisy
+BASS_Sub_BASS_Metal_Pluck.fxp.wav,Noisy,Transient,Mellow,Sub-Heavy,Groove,Spiky,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Mellow Metal Pluck,Synth/Lead,Sub-Heavy,Mellow,Transient,Rich
+BASS_Sub_BASS_metalic_crazy_glide.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Dense,Compressed,Loud,Rich,Bass,Tonal,Bass,Dark & Tonal,4,Metallic Glide Bass,Bass,Sub-Heavy,Dark,Swell,Rich
+BASS_Sub_BASS_Mr_Black.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Sub Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Mr_Blue.fxp.wav,Noisy,Soft,Present,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Soft Sub Lead,Synth/Lead,Sub-Heavy,Present,Soft,Noisy
+BASS_Sub_BASS_Mr_Green.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Present Complex Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_Mr_Orange.fxp.wav,Noisy,Click,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Sub Click,Synth/Lead,Sub-Heavy,Bright,Click,Noisy
+BASS_Sub_BASS_Mr_Pink.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Compressed,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Mellow Compressed Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Mr_Red.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Present Sub Swell,Synth/Lead,Sub-Heavy,Present,Swell,Noisy
+BASS_Sub_BASS_Mr_Yellow.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Present Sub Swell,Synth/Lead,Sub-Heavy,Present,Swell,Noisy
+BASS_Sub_BASS_Narsty.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Nasty Bright Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_Nasty_Boi.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Nasty Bright Pad,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+BASS_Sub_BASS_Neuro_Warper.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Neuro Warp Pad,Synth/Lead,Sub-Heavy,Present,Pad,Noisy
+BASS_Sub_BASS_neuroscreamblast.wav,Noisy,Click,Dark,No Lows,Sparse,Sausage,Silent,Pure Tone,Noise/Riser,FX/Ambient,Noise/Riser,Dark & Noisy,1,Neuro Scream Riser,Noise/Riser,No Lows,Dark,Click,Noisy
+BASS_Sub_BASS_Nihilist.fxp.wav,Noisy,Swell,Airy,Sub-Heavy,Dense,Spiky,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Airy Nihilist Swell,Synth/Lead,Sub-Heavy,Airy,Swell,Noisy
+BASS_Sub_BASS_Nu_Sound_3.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Mellow Complex Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Oldschool.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Groove,Punchy,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,4,Oldschool Mellow Bass,Bass,Sub-Heavy,Mellow,Swell,Rich
+BASS_Sub_BASS_Popularized.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Roll,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Present Rolling Lead,Synth/Lead,Sub-Heavy,Present,Swell,Noisy
+BASS_Sub_BASS_questionablewonkyboi.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Wonky Bright Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_BASS_REESE.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Dense,Compressed,Loud,Simple,Bass,Tonal,Bass,Dark & Tonal,5,Classic Dark Reese,Bass,Sub-Heavy,Dark,Swell,Simple
+BASS_Sub_BASS_riddimboieatshiswheaties.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Groove,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Riddim Groove Swell,Synth/Lead,Sub-Heavy,Present,Swell,Noisy
+BASS_Sub_BASS_Ringer.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Ringer Swell Lead,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_Ringmod_Bass_1.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Mellow Ringmod Lead,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Ringmod_Bass_2.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Compressed,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Compressed Ringmod,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_RoundWomp_FM.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Dynamic,Medium,Complex,Bass,Tonal,Bass,Dark & Tonal,5,Round FM Womp,Bass,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Rubber_Screecher.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Rubber Screech Pad,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+BASS_Sub_BASS_Shaolin.fxp.wav,Noisy,Click,Dark,Sub-Heavy,One-Shot,Dynamic,Medium,Complex,Kick,Percussion,Kick,Dark & Tonal,2,Shaolin Sub Kick,Kick,Sub-Heavy,Dark,Click,Complex
+BASS_Sub_BASS_shnorkelwhip.fxp.wav,Noisy,Pluck,Dark,Sub-Heavy,Sparse,Spiky,Silent,Simple,Bass,Tonal,Bass,Dark & Tonal,3,Dark Snorkel Pluck,Bass,Sub-Heavy,Dark,Pluck,Simple
+BASS_Sub_BASS_short_saturated_stabs.fxp.wav,Noisy,Transient,Mellow,Sub-Heavy,Dense,Dynamic,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,5,Saturated Sub Stab,Bass,Sub-Heavy,Mellow,Transient,Rich
+BASS_Sub_BASS_shtandardtunedreese.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Compressed,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Standard Tuned Reese,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Slo_Starter.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Roll,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Slow Starter Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_SOOPERWOB.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Super Mellow Wob,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+BASS_Sub_BASS_Speak.fxp.wav,Noisy,Soft,Dark,Sub-Heavy,One-Shot,Spiky,Quiet,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Dark Spoken Bass,Bass,Sub-Heavy,Dark,Soft,Rich
+BASS_Sub_BASS_Squishy_Wub_Add_OTT_.fxp.wav,Noisy,Pad,Dark,Sub-Heavy,Dense,Punchy,Quiet,Rich,Bass,Tonal,Bass,Dark & Tonal,5,Squishy Dark Wub,Bass,Sub-Heavy,Dark,Pad,Rich
+BASS_Sub_BASS_Str8_Bit_2.fxp.wav,Noisy,Transient,Bright,Sub-Heavy,Dense,Compressed,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Bit Stab,Synth/Lead,Sub-Heavy,Bright,Transient,Noisy
+BASS_Sub_BASS_Technobabble.fxp.wav,Noisy,Swell,Airy,Sub-Heavy,Groove,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Airy Techno Swell,Synth/Lead,Sub-Heavy,Airy,Swell,Noisy
+BASS_Sub_BASS_ToadVox.fxp.wav,Noisy,Swell,Airy,Sub-Heavy,Groove,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Airy Vocal Swell,Synth/Lead,Sub-Heavy,Airy,Swell,Noisy
+BASS_Sub_BASS_Tosser.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Tosser Swell Lead,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_True_Reece.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Roll,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,True Reese Pad,Synth/Lead,Sub-Heavy,Present,Pad,Noisy
+BASS_Sub_BASS_UK_Wub_3.fxp.wav,Noisy,Soft,Dark,Sub-Heavy,Groove,Spiky,Quiet,Simple,Bass,Tonal,Bass,Dark & Tonal,4,UK Dark Wub,Bass,Sub-Heavy,Dark,Soft,Simple
+BASS_Sub_BASS_Valkyrie.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,Groove,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Valkyrie Bright Pad,Synth/Lead,Sub-Heavy,Bright,Pad,Complex
+BASS_Sub_BASS_weakriddim.fxp.wav,Noisy,Transient,Dark,Sub-Heavy,Groove,Punchy,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,4,Weak Riddim Stab,Bass,Sub-Heavy,Dark,Transient,Rich
+BASS_Sub_BASS_WIGGYWOB.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Dense,Punchy,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,4,Wiggy Wobble Bass,Bass,Sub-Heavy,Dark,Swell,Rich
+BASS_Sub_BASS_wookroasters.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Roll,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Roaster Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+BASS_Sub_BASS_wookwubs.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Roll,Punchy,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,4,Dark Wook Wub,Bass,Sub-Heavy,Dark,Swell,Rich
+BASS_Sub_BASS_Wub_Stab.fxp.wav,Noisy,Pad,Dark,Sub-Heavy,One-Shot,Spiky,Quiet,Rich,Bass,Tonal,Bass,Dark & Tonal,5,Dark Wub Stab,Bass,Sub-Heavy,Dark,Pad,Rich
+BASS_Sub_BASS_Zipper_Reese.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Dynamic,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Zipper Reese,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+BASS_Sub_SYN_Verbsus.fxp.wav,Noisy,Soft,Dark,Sub-Heavy,Dense,Dynamic,Loud,Simple,Bass,Tonal,Bass,Dark & Tonal,3,Soft Dark Bass,Bass,Sub-Heavy,Dark,Soft,Simple
+FX_Misc_FX_absolutecrust.fxp.wav,Weakly Tonal,Pad,Bright,Sub-Heavy,One-Shot,Compressed,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Crusty Bright Stab,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+FX_Misc_FX_Bandpass_Top_Biter.fxp.wav,Noisy,Swell,Bright,Full,Dense,Spiky,Quiet,Complex,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Biter Swell,Synth/Lead,Full,Bright,Swell,Complex
+FX_Misc_FX_Bassy_Downlifter.fxp.wav,Noisy,Swell,Airy,Sub-Heavy,One-Shot,Punchy,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,5,Bassy Air Sweeper,Pad/Atmosphere,Sub-Heavy,Airy,Swell,Noisy
+FX_Misc_FX_Bit_Boy.fxp.wav,Noisy,Swell,Airy,Sub-Heavy,Roll,Spiky,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,3,Airy Bit Swell,Pad/Atmosphere,Sub-Heavy,Airy,Swell,Noisy
+FX_Misc_FX_Breathy_Riser.fxp.wav,Noisy,Swell,Present,No Lows,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Breathy Riser Lead,Synth/Lead,No Lows,Present,Swell,Complex
+FX_Misc_FX_Click_Wind_Down.fxp.wav,Noisy,Transient,Airy,Thin,Roll,Spiky,Quiet,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,4,Airy Wind Down,Pad/Atmosphere,Thin,Airy,Transient,Noisy
+FX_Misc_FX_evil_noise_generator.fxp.wav,Weakly Tonal,Transient,Bright,Thin,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Evil Noise Stab,Synth/Lead,Thin,Bright,Transient,Noisy
+FX_Misc_FX_Five_O_Siren.fxp.wav,Noisy,Swell,Bright,Thin,One-Shot,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Siren Swell,Synth/Lead,Thin,Bright,Swell,Complex
+FX_Misc_FX_Gabber_Growl.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Gabber Growl,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+FX_Misc_FX_GlassInsect.fxp.wav,Atonal,Pad,Present,Thin,Dense,Dynamic,Loud,Rich,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Glassy Insect Pad,Synth/Lead,Thin,Present,Pad,Rich
+FX_Misc_FX_GnarDive.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Mellow Gnar Dive,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+FX_Misc_FX_Human_Throat_Click.fxp.wav,Noisy,Pluck,Mellow,Balanced,Dense,Spiky,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Mellow Throat Pluck,Synth/Lead,Balanced,Mellow,Pluck,Rich
+FX_Misc_FX_Longingly.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Longing Pad,Synth/Lead,Sub-Heavy,Present,Pad,Complex
+FX_Misc_FX_LZR_1.fxp.wav,Noisy,Soft,Bright,Thin,Roll,Spiky,Silent,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Laser Roll,Synth/Lead,Thin,Bright,Soft,Noisy
+FX_Misc_FX_Mystery_Box.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Mystery Bright Pad,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+FX_Misc_FX_PsySquelch.fxp.wav,Noisy,Pad,Present,Balanced,Dense,Spiky,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Psy Squelch Pad,Synth/Lead,Balanced,Present,Pad,Complex
+FX_Misc_FX_Replicant.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Replicant Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+FX_Misc_FX_Riser_Noise.fxp.wav,Noisy,Swell,Airy,Thin,One-Shot,Punchy,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,5,Airy Noise Riser,Pad/Atmosphere,Thin,Airy,Swell,Noisy
+FX_Misc_FX_riser_siren_maker.fxp.wav,Noisy,Pad,Airy,Balanced,One-Shot,Punchy,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,5,Airy Siren Riser,Pad/Atmosphere,Balanced,Airy,Pad,Noisy
+FX_Misc_FX_Scratch_Fill.fxp.wav,Noisy,Swell,Airy,Balanced,Roll,Spiky,Quiet,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,4,Airy Scratch FX,Pad/Atmosphere,Balanced,Airy,Swell,Noisy
+FX_Misc_FX_Space_Plastic_.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Space Plastic Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+FX_Misc_FX_Stretchy_Squelch.fxp.wav,Noisy,Pad,Present,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Stretchy Squelch Pad,Synth/Lead,Sub-Heavy,Present,Pad,Complex
+FX_Misc_FX_Sub_Downlifter.fxp.wav,Noisy,Pad,Bright,Sub-Heavy,One-Shot,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,5,Bright Sub Downer,Synth/Lead,Sub-Heavy,Bright,Pad,Noisy
+FX_Misc_FX_THX_Sound.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright THX Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+LEAD_Mono_LD_Analog.fxp.wav,Tonal,Transient,Bright,Sub-Heavy,One-Shot,Spiky,Medium,Noisy,Clap/Rimshot,Percussion,Clap/Rimshot,Bright & Tonal,1,Analog Tonal Clap,Clap/Rimshot,Sub-Heavy,Bright,Transient,Tonal
+LEAD_Mono_LD_Chiptune_Awesomeness.fxp.wav,Noisy,Swell,Bright,Full,Dense,Dynamic,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Chip Swell,Synth/Lead,Full,Bright,Swell,Noisy
+LEAD_Mono_LD_Classic_Acid.fxp.wav,Weakly Tonal,Click,Present,Sub-Heavy,One-Shot,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Classic Acid Click,Synth/Lead,Sub-Heavy,Present,Click,Complex
+LEAD_Mono_LD_Flute.fxp.wav,Weakly Tonal,Swell,Mellow,Sub-Heavy,Roll,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,2,Mellow Sub Lead,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+LEAD_Mono_LD_formant_lead.fxp.wav,Atonal,Pluck,Dark,Sub-Heavy,Dense,Dynamic,Loud,Rich,Bass,Tonal,Bass,Dark & Tonal,2,Dark Formant Bass,Bass,Sub-Heavy,Dark,Pluck,Atonal
+LEAD_Mono_LD_GameGenie.fxp.wav,Noisy,Click,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Game Click,Synth/Lead,Sub-Heavy,Bright,Click,Noisy
+LEAD_Mono_LD_Micron.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Dense,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Micron Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+LEAD_Mono_LD_Pineapple.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Pineapple Swell Lead,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+LEAD_Mono_LD_Shampion_Chip.fxp.wav,Noisy,Click,Airy,Sub-Heavy,One-Shot,Compressed,Loud,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,2,Airy Chip Click,Pad/Atmosphere,Sub-Heavy,Airy,Click,Noisy
+LEAD_Mono_LD_Slow_Saw_2.fxp.wav,Noisy,Pad,Bright,Full,Groove,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Slow Bright Saw,Synth/Lead,Full,Bright,Pad,Noisy
+LEAD_Mono_LD_Square_Guitar.fxp.wav,Noisy,Transient,Airy,Sub-Heavy,Dense,Punchy,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,2,Airy Square Stab,Pad/Atmosphere,Sub-Heavy,Airy,Transient,Noisy
+PAD_Evolving_PAD_Bubbly_Pad.fxp.wav,Atonal,Swell,Present,Sub-Heavy,Dense,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,2,Bubbly Sub Swell,Synth/Lead,Sub-Heavy,Present,Swell,Atonal
+PAD_Evolving_PAD_Cloud_Wobbles.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Roll,Punchy,Medium,Simple,Bass,Tonal,Bass,Dark & Tonal,2,Cloud Wobble Bass,Bass,Sub-Heavy,Dark,Swell,Simple
+PAD_Evolving_PAD_Electric_Nature.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Dense,Dynamic,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,2,Electric Nature Bass,Bass,Sub-Heavy,Dark,Swell,Rich
+PAD_Evolving_PAD_FOG.fxp.wav,Weakly Tonal,Swell,Dark,Sub-Heavy,Dense,Punchy,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,2,Dark Fog Bass,Bass,Sub-Heavy,Dark,Swell,Rich
+PAD_Evolving_PAD_Immersive_Pad.fxp.wav,Weakly Tonal,Swell,Present,Sub-Heavy,Groove,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,2,Immersive Sub Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+PAD_Evolving_PAD_Lush_Movement_Pad.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Punchy,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,2,Lush Mellow Lead,Synth/Lead,Sub-Heavy,Mellow,Swell,Rich
+PAD_Evolving_PAD_Major_Jazz_Play_5th_or_4th_.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Groove,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,2,Mellow Jazz Lead,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+PAD_Evolving_PAD_Minor_Jazz_Play_5th_.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Groove,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,2,Mellow Jazz Lead,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+PAD_Evolving_PAD_Proto.fxp.wav,Atonal,Swell,Mellow,Balanced,Roll,Punchy,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,2,Mellow Proto Lead,Synth/Lead,Balanced,Mellow,Swell,Rich
+PAD_Evolving_PAD_Resonantenna.fxp.wav,Noisy,Swell,Dark,Sub-Heavy,Dense,Dynamic,Loud,Rich,Bass,Tonal,Bass,Dark & Tonal,2,Dark Resonant Bass,Bass,Sub-Heavy,Dark,Swell,Rich
+PAD_Evolving_PAD_Sirius.fxp.wav,Weakly Tonal,Transient,Present,Sub-Heavy,Groove,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,2,Sirius Stab Lead,Synth/Lead,Sub-Heavy,Present,Transient,Complex
+PLUCK_Short_PLK_90_s_Pluck.fxp.wav,Noisy,Click,Dark,Sub-Heavy,Groove,Spiky,Silent,Rich,Bass,Tonal,Bass,Dark & Tonal,4,90s Dark Click Bass,Bass,Sub-Heavy,Dark,Click,Rich
+PLUCK_Short_PLK_Beautiful_Bells.fxp.wav,Weakly Tonal,Click,Mellow,Sub-Heavy,One-Shot,Spiky,Silent,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,2,Mellow Bell Click,Synth/Lead,Sub-Heavy,Mellow,Click,Rich
+PLUCK_Short_PLK_Beautiful_Xylo_Pluck.fxp.wav,Weakly Tonal,Pluck,Dark,Sub-Heavy,One-Shot,Spiky,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,2,Dark Xylo Bass,Bass,Sub-Heavy,Dark,Pluck,Rich
+PLUCK_Short_PLK_Lush_Wub.fxp.wav,Weakly Tonal,Swell,Dark,Sub-Heavy,Groove,Punchy,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,2,Lush Dark Wub,Bass,Sub-Heavy,Dark,Swell,Rich
+PLUCK_Short_PLK_Power_Piano.fxp.wav,Noisy,Transient,Present,Sub-Heavy,Groove,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,2,Power Piano Stab,Synth/Lead,Sub-Heavy,Present,Transient,Complex
+PLUCK_Short_PLK_Rave.fxp.wav,Noisy,Click,Bright,Sub-Heavy,Roll,Spiky,Quiet,Noisy,Cymbal,Percussion,Cymbal,Bright & Tonal,1,Bright Rave Cymbal,Cymbal,Sub-Heavy,Bright,Click,Noisy
+SEQ_Rhythmic_ARP_Acid_Sequencer.fxp.wav,Noisy,Pad,Mellow,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Mellow Acid Seq,Synth/Lead,Sub-Heavy,Mellow,Pad,Complex
+SEQ_Rhythmic_ARP_ACID.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,Roll,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,4,Bright Acid Swell,Synth/Lead,Sub-Heavy,Bright,Swell,Complex
+SEQ_Rhythmic_ARP_anicemelody.fxp.wav,Clear Pitch,Swell,Mellow,No Lows,Groove,Compressed,Loud,Simple,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,5,Clear Melodic Swell,Synth/Lead,No Lows,Mellow,Swell,Clear Pitch
+SEQ_Rhythmic_ARP_Anti.fxp.wav,Noisy,Swell,Bright,Thin,Roll,Spiky,Quiet,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Bright Thin Sequence,Synth/Lead,Thin,Bright,Swell,Noisy
+SEQ_Rhythmic_ARP_Boss_Battle.fxp.wav,Atonal,Pad,Airy,Thin,Dense,Dynamic,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,3,Airy Battle Pad,Pad/Atmosphere,Thin,Airy,Pad,Atonal
+SEQ_Rhythmic_ARP_closetmelody.fxp.wav,Weakly Tonal,Pad,Mellow,Balanced,Dense,Dynamic,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Mellow Closet Bass,Bass,Balanced,Mellow,Pad,Rich
+SEQ_Rhythmic_ARP_Epic_Intro.fxp.wav,Noisy,Transient,Present,Sub-Heavy,Roll,Punchy,Medium,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Epic Intro Stab,Synth/Lead,Sub-Heavy,Present,Transient,Noisy
+SEQ_Rhythmic_ARP_Game_Boi_2.fxp.wav,Atonal,Swell,Present,Full,Roll,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Gameboi Swell Seq,Synth/Lead,Full,Present,Swell,Complex
+SEQ_Rhythmic_ARP_Its_Here.fxp.wav,Weakly Tonal,Swell,Dark,Thin,Groove,Spiky,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Dark Thin Bass,Bass,Thin,Dark,Swell,Rich
+SYNTH_Poly_CHRD_Slow_Synth_Wobble.fxp.wav,Atonal,Swell,Mellow,Sub-Heavy,Dense,Punchy,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,5,Slow Mellow Wobble,Synth/Lead,Sub-Heavy,Mellow,Swell,Atonal
+SYNTH_Poly_SYN_AnalogDepth.fxp.wav,Atonal,Swell,Mellow,Sub-Heavy,Dense,Dynamic,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Analog Depth Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Rich
+SYNTH_Poly_SYN_AnalogVelPan.fxp.wav,Weakly Tonal,Transient,Mellow,Sub-Heavy,One-Shot,Punchy,Medium,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,4,Mellow Analog Stab,Synth/Lead,Sub-Heavy,Mellow,Transient,Rich
+SYNTH_Poly_SYN_DeepTrickle.fxp.wav,Noisy,Pad,Mellow,Sub-Heavy,Groove,Compressed,Loud,Rich,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Deep Mellow Pad,Synth/Lead,Sub-Heavy,Mellow,Pad,Rich
+SYNTH_Poly_SYN_Glidey_Grinder.fxp.wav,Noisy,Swell,Present,Sub-Heavy,Sparse,Dynamic,Loud,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,4,Gliding Grinder Swell,Synth/Lead,Sub-Heavy,Present,Swell,Complex
+SYNTH_Poly_SYN_Huge_Super_Saw.fxp.wav,Noisy,Swell,Airy,Sub-Heavy,Dense,Punchy,Medium,Noisy,Pad/Atmosphere,FX/Ambient,Pad/Atmosphere,Bright & Clean,4,Huge Airy Supersaw,Pad/Atmosphere,Sub-Heavy,Airy,Swell,Noisy
+SYNTH_Poly_SYN_IDMSaws.fxp.wav,Noisy,Swell,MMellow,Sub-Heavy,Dense,Dynamic,Medium,Complex,Synth/Lead,Tonal,Synth/Lead,Dark & Tonal,3,Mellow IDM Saws,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
+SYNTH_Poly_SYN_Low_Rohdes.fxp.wav,Weakly Tonal,Transient,Dark,Sub-Heavy,Groove,Punchy,Medium,Simple,Bass,Tonal,Bass,Dark & Tonal,4,Low Dark Rhodes,Bass,Sub-Heavy,Dark,Transient,Simple
+SYNTH_Poly_SYN_Organvoid.fxp.wav,Atonal,Swell,Dark,Sub-Heavy,Roll,Dynamic,Medium,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Dark Organ Bass,Bass,Sub-Heavy,Dark,Swell,Rich
+SYNTH_Poly_SYN_Raverade.fxp.wav,Noisy,Pad,Dark,Sub-Heavy,One-Shot,Spiky,Quiet,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Dark Rave Stab,Bass,Sub-Heavy,Dark,Pad,Rich
+SYNTH_Poly_SYN_Uppercut.fxp.wav,Noisy,Pad,Dark,Sub-Heavy,One-Shot,Spiky,Quiet,Rich,Bass,Tonal,Bass,Dark & Tonal,3,Dark Uppercut Bass,Bass,Sub-Heavy,Dark,Pad,Rich
+SYNTH_Poly_SYN_Vacuumcrisp.fxp.wav,Noisy,Swell,Bright,Sub-Heavy,One-Shot,Compressed,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Bright & Tonal,3,Crisp Vacuum Stab,Synth/Lead,Sub-Heavy,Bright,Swell,Noisy
+SYNTH_Poly_SYN_VastWet.fxp.wav,Noisy,Swell,Mellow,Sub-Heavy,Dense,Sausage,Loud,Noisy,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Vast Wet Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Noisy
+SYNTH_Poly_SYN_Zarathustra.fxp.wav,Weakly Tonal,Swell,Mellow,Sub-Heavy,Dense,Sausage,Clipped,Complex,Synth/Lead,Tonal,Synth/Lead,Mid & Tonal,3,Clipped Mellow Swell,Synth/Lead,Sub-Heavy,Mellow,Swell,Complex
